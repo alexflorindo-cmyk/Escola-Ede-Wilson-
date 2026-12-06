@@ -1,0 +1,19 @@
+{
+  "name": "EDE WILSON – ESCOLA",
+  "short_name": "EDE WILSON",
+  "description": "Portal da Escola Estadual Professor Ede Wilson Gonzaga",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#153b66",
+  "icons": [
+    {
+      "src": "icons/ede-wilson.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
